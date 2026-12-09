@@ -1,5 +1,11 @@
 # Experimental data - Autopilots Need Parachutes: Lessons Learned from LLM-Automated Embedded ML Pipelines
 
+[![Paper](https://img.shields.io/badge/Paper-ACM%20Middleware%202026-2D98BB?logo=acm)](https://doi.org/10.1145/3801927.3810472)
+[![ACM Artifacts Evaluated: Functional](https://img.shields.io/badge/ACM%20Artifacts%20Evaluated-Functional-FF3A56?logo=acm)](https://doi.org/10.1145/3801927.3810472)
+[![Evaluated Code](https://img.shields.io/badge/Evaluated%20Code-middleware26--artifacts-1F6FB2?logo=github)](https://github.com/beaver-edge/middleware26-artifacts)
+[![Reproduction Dataset](https://img.shields.io/badge/Reproduction%20Dataset-middleware26-2E8B57?logo=github)](https://github.com/beaver-edge/middleware26)
+[![License](https://img.shields.io/badge/License-MIT-1E2A3A)](./LICENSE)
+
 **This repository mainly provides the original data and test results reported in the paper: [experimental_data/](experimental_data/README_exp-data.md) stores the experimental data and results used to generate the report in the paper.** 
 
 ## To access the source code and experience our framework more smoothly, please visit [beaver-edge/middleware26-artifacts](https://github.com/beaver-edge/middleware26-artifacts), though this outdated repository still remains instructional.
